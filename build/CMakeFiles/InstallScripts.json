@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/tejas/Desktop/cutefishOS/cutefish-EVA/build/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-EVA/build/toolkit-base/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

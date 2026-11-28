@@ -1,0 +1,19 @@
+Start testing: Nov 28 15:11 IST
+----------------------------------------------------------
+1/1 Testing: eva_tests
+1/1 Test: eva_tests
+Command: "/home/tejas/Desktop/cutefishOS/cutefish-EVA/build/cutefish-eva-tests"
+Directory: /home/tejas/Desktop/cutefishOS/cutefish-EVA/build
+"eva_tests" start time: Nov 28 15:11 IST
+Output:
+----------------------------------------------------------
+All cutefish-EVA tests passed!
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"eva_tests" end time: Nov 28 15:11 IST
+"eva_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 28 15:11 IST

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Cutefish EVA
+Comment=OS-native multimodal AI assistant
+Exec=cutefish-eva-gui
+Icon=cutefish-eva
+Type=Application
+Categories=Utility;
